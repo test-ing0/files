@@ -1,0 +1,40 @@
+body{
+  background-color: rgb(4, 0, 40);
+  padding: 25px;
+
+}
+.title {
+	color: #5C6AC4;
+}
+
+a.button {
+     transform: translateX(10px);
+    background: linear-gradient(to right bottom, #15aa0d, #44ff34) ;
+    display: inline-block;
+    padding: 12px 30px;
+    color: rgb(0, 0, 0) ;
+    text-decoration: none; /* מוריד את הקו התחתון של הקישור */
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    margin-bottom: 10px; /* מרווח קטן בין הכפתורים */
+    transition: transform 0.2s;
+}
+
+a.button:hover {
+    
+    transform: /*translateY(-5px)*/  translateX(20px);
+}
+
+a.button button {
+    background: transparent ; /* הופך את רקע הדפדפן לשקוף */
+    border: none ;             /* מוחק את המסגרת האפורה */
+    color: inherit ;          /* לוקח את הצבע הלבן מהקישור */
+    font: inherit ;           /* לוקח את הגופן מהקישור */
+    padding: 0 ;              /* מוחק רווחים מיותרים */
+    cursor: pointer ;
+    outline: none ;
+}
